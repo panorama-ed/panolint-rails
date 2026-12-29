@@ -19,5 +19,5 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency "brakeman", "8.1.0"
   spec.add_dependency "rubocop-rails", "2.38.0"
-  spec.add_dependency "rubocop-rspec_rails", "2.33.0"
+  spec.add_dependency "rubocop-rspec_rails", "2.34.0"
 end
